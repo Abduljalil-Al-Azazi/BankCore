@@ -1,0 +1,40 @@
+# =================================
+# BankSystem .gitignore
+# =================================
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.iobj
+*.ipdb
+*.idb
+
+# Visual Studio files
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Data files (contain sensitive information)
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+0
+
+# User-specific files
+*.user
+
+# IDE files
+.idea/
+*.code-workspace
